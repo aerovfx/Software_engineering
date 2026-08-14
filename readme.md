@@ -1,85 +1,73 @@
-# Software Engineering
+# Software Engineering Learning Hub
 
-Kho học liệu phát triển phần mềm, từ nền tảng khoa học máy tính đến web, mobile, cloud, DevOps và blockchain.
+Kho học liệu Software Engineering theo lộ trình 10 tuần, từ nền tảng khoa học máy tính đến web, mobile, cloud, DevOps, blockchain và các ngôn ngữ lập trình hiện đại.
 
-## Website khóa học
+> **Học trực tuyến:** [aerovfx.github.io/Software_engineering](https://aerovfx.github.io/Software_engineering/)
 
-Kho này có cổng học tập GitHub Pages được tạo tự động từ các file Markdown, hỗ trợ theo dõi tiến độ, khảo sát, đánh giá đồng đẳng và chấm điểm giáo viên. Xem hướng dẫn chạy và xuất bản tại [`docs/README.md`](docs/README.md).
+## Tính năng
 
-## Lộ trình ngôn ngữ lập trình
+- Tự động tạo danh mục khóa học từ các file Markdown.
+- Đọc bài theo tuần, tìm kiếm khóa học và lưu tiến độ trên trình duyệt.
+- Khảo sát phản hồi cuối khóa.
+- Đánh giá đồng đẳng theo rubric 40 điểm.
+- Giáo viên chấm điểm, quy đổi thang 10 và xuất bảng điểm CSV.
+- Giao diện responsive, hỗ trợ chế độ sáng và tối.
 
-Các khóa nền tảng mới được đặt tại [`5_Programming_Languages`](5_Programming_Languages/INDEX.md):
+## Danh mục khóa học
 
-- **Rust Fundamentals**: ownership, borrowing, enum, trait, xử lý lỗi, concurrency và CLI.
-- **Modern C++**: RAII, STL, smart pointer, generic programming, testing và CMake.
-- **Modern C#/.NET**: OOP, LINQ, async/await, dependency injection, testing và Web API.
+### Nền tảng và Web/Mobile
 
-Rust Backend và Rust Web3 vẫn là các lộ trình chuyên sâu, học sau Rust Fundamentals.
+- CS Fundamentals với Pascal.
+- Web Front-End Development Foundations.
+- Web Back-End Development Foundations.
+- React Native.
+- Rust Back-End Development.
 
-## Web3
+### Cloud, DevOps và Web3
 
-Web3 là thế hệ tiếp theo của internet, tập trung vào công nghệ blockchain, phi tập trung (decentralization) và quyền sở hữu dữ liệu. Dưới đây là các lĩnh vực chính của Web3:
+- Cloud Computing & DevOps.
+- Professional Developer Tools — Git & Docker.
+- Web3 & Blockchain với Solidity.
+- Rust Web3 & Solana.
 
-1. Blockchain & Smart Contracts
-   - Lớp nền tảng (Layer 1, Layer 2)
-     - Layer 1: Ethereum, Solana, BNB Chain, Bitcoin.
-     - Layer 2: Polygon, Arbitrum, Optimism (tăng tốc độ, giảm phí).
-   - Smart Contracts
-     - Chạy trên blockchain, tự động hóa giao dịch.
-     - Ngôn ngữ: Solidity (Ethereum), Rust (Solana), Move (Aptos, Sui).
-   - Oracles
-     - Cung cấp dữ liệu ngoài blockchain (Chainlink, Band Protocol).
+### Ngôn ngữ lập trình
 
-2. DeFi (Tài chính phi tập trung - Decentralized Finance)
-   - Sàn giao dịch phi tập trung (DEX)
-     - Uniswap, PancakeSwap, dYdX.
-   - Lending & Borrowing (Vay & cho vay)
-     - Aave, Compound.
-   - Stablecoins & Thanh toán
-     - USDT, USDC, DAI.
-   - Yield Farming, Staking
-     - Kiếm lợi nhuận từ tài sản crypto.
-   - Tài sản tổng hợp (Synthetic Assets)
-     - Synthetix, Mirror Protocol (tạo tài sản mô phỏng cổ phiếu, vàng).
+- [Modern C++](5_Programming_Languages/cpp-modern-10weeks/INDEX.md).
+- [Modern C#/.NET](5_Programming_Languages/csharp-dotnet-10weeks/INDEX.md).
+- [Rust Fundamentals](5_Programming_Languages/rust-fundamentals-10weeks/INDEX.md).
 
-3. NFTs & Metaverse
-   - NFTs (Non-Fungible Tokens)
-     - Nghệ thuật số (Bored Ape, Azuki).
-     - NFT game (Axie Infinity, Gods Unchained).
-     - Tài sản số: âm nhạc, vé sự kiện, tên miền Web3 (ENS, Unstoppable Domains).
-   - Metaverse
-     - Thế giới ảo: Decentraland, The Sandbox.
-     - Ứng dụng trong giáo dục, giải trí, thương mại.
+## Cấu trúc
 
-4. DAOs (Tổ chức tự trị phi tập trung - Decentralized Autonomous Organizations)
-   - DAO quản lý dự án: MakerDAO, Gitcoin DAO.
-   - DAO cộng đồng: Friends with Benefits (FWB), ConstitutionDAO.
-   - DAO đầu tư: Flamingo DAO, BitDAO.
+Mỗi khóa học thường gồm:
 
-5. Gaming & GameFi (Game + DeFi)
-   - Play-to-Earn (P2E)
-     - Axie Infinity, Illuvium.
-   - Move-to-Earn (M2E)
-     - STEPN, Genopets.
-   - Virtual Economies
-     - Các nền kinh tế trong game blockchain.
-
-6. Decentralized Identity & Privacy
-   - SSI (Self-Sovereign Identity)
-     - ENS (Ethereum Name Service), Unstoppable Domains.
-   - Zero-Knowledge Proofs (ZKPs)
-     - ZK-SNARKs, ZK-Rollups (Aztec, zkSync).
-
-7. SocialFi (Mạng xã hội phi tập trung)
-   - Decentralized Social Media
-     - Lens Protocol, Farcaster.
-   - Content Monetization
-     - Mirror.xyz (Web3 blogging), Audius (âm nhạc phi tập trung).
-
-8. AI & Web3 (Kết hợp AI với Blockchain)
-   - AI phi tập trung (Decentralized AI)
-     - Ocean Protocol (data marketplace).
-   - AI & Smart Contracts
-     - Tự động hóa tài chính, bảo mật hợp đồng thông minh.
+```text
+<course>/
+├── INDEX.md
+├── schedule.md
+├── lessons/week01.md ... week10.md
+├── exercises/week01 ... week10
+├── code/
+└── projects/final_project.md
 ```
-# Software_engineering
+
+Website nằm trong [`docs/`](docs/README.md). Script [`scripts/build-course-data.mjs`](scripts/build-course-data.mjs) quét các file `INDEX.md` và bài học để tạo catalog cùng nội dung dùng cho GitHub Pages.
+
+## Chạy cục bộ
+
+Yêu cầu Node.js 22+ và Python 3:
+
+```bash
+npm run build
+npm run check
+npm run serve
+```
+
+Sau đó mở [http://localhost:4173](http://localhost:4173).
+
+## Xuất bản
+
+Workflow [`.github/workflows/pages.yml`](.github/workflows/pages.yml) tự động build và deploy lên GitHub Pages khi có thay đổi trên `main` hoặc `master`.
+
+## Lưu ý về dữ liệu
+
+GitHub Pages là website tĩnh. Tiến độ học, khảo sát, peer review và điểm giáo viên được lưu trong `localStorage` của từng trình duyệt. Giáo viên nên xuất CSV để lưu trữ hoặc nhập vào hệ thống quản lý lớp học chính thức; không nhập dữ liệu nhạy cảm lên website.
