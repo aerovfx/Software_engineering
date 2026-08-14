@@ -1,0 +1,8 @@
+.DS_Store
+docs/content/
+node_modules/
+bin/
+obj/
+__pycache__/
+.venv/
+venv/

@@ -1,0 +1,10 @@
+{
+  "name": "software-engineering-learning-portal",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build-course-data.mjs",
+    "serve": "python3 -m http.server 4173 -d docs",
+    "check": "node scripts/check-site.mjs"
+  }
+}
